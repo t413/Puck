@@ -4,8 +4,8 @@
 
 Puck is a 8DOF bipedal wheeled robot project.
 
-![puck romping](https://t413.com/p/projects/puck/puck3.gif)
-![puck gif horizontal](https://t413.com/p/projects/puck/pucktraining.gif)
+![puck romping on RL](https://t413.com/p/projects/puck/puck-rl.gif)
+![puck simulation](https://t413.com/p/projects/puck/pucktraining.gif)
 
 ## Links & Resources:
 
@@ -21,6 +21,8 @@ See [Releases](https://github.com/t413/Puck/releases) for the latest!
 
 - Reinforcement learning running on-device!
 - Includes the policy.h/cpp generated from the policy trained and deployed with my [Puck-Training](https://t413.com/go/puck-rl?ref=puckgh) repository.
+- Wifi support! Full API on UDP port 9000 (and now on Serial)
+- WiFi teleplot support, streams data to a teleplot instance [[github](https://github.com/nesnes/teleplot)]. Standalone or in VSCode
 
 
 ## Powered by the [MultiMotor library](https://github.com/t413/multimotor)
